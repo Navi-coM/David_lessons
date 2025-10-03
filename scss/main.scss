@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+}
+
+html,
+body {
+    min-height: 100vh;
+    font-size: 17px;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #b8e6eb;
+    background: linear-gradient(45deg, #7d8e94, #0c3446);
+}
+
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+.header {
+    background: linear-gradient(#435d84, #3f3f3f);
+    padding: 1px 0;
+
+}
+.list-lesson {
+    padding-left: 24px;
+    list-style: none;
+
+    &__item {
+        margin-bottom: 10px;
+    }
+}
